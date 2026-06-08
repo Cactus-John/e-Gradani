@@ -19,3 +19,5 @@ $('nextGuide').addEventListener('click',()=>{step++; if(step>=steps.length){clos
 function closeGuide(){ $('overlay').classList.add('hidden'); document.querySelectorAll('.focus').forEach(e=>e.classList.remove('focus')); }
 $('closeGuide').addEventListener('click',closeGuide);
 $('resetDemo').addEventListener('click',()=>location.reload());
+
+// T4/T6: overlay vodic povezuje prototip i implementaciju.
