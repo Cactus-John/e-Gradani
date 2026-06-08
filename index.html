@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>e-Građani AI asistent - prototip</title>
+  <link rel="stylesheet" href="src/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">e-Građani <span>AI pomoćnik</span></div>
+    <nav><button id="startGuide">Pokreni vodič</button><button id="resetDemo">Reset</button></nav>
+  </header>
+  <main>
+    <section class="hero card">
+      <h1>Dobro došli, Marija</h1>
+      <p>Ovaj prototip pomaže korisnicima koji se teže snalaze u sustavu e-Građani.</p>
+      <div class="chips"><button data-service="potvrda">Potvrda o mirovini</button><button data-service="rodni">Rodni list</button><button data-service="zdravlje">Portal zdravlja</button></div>
+    </section>
+    <section class="grid">
+      <article id="recommended" class="card highlight">
+        <h2>Preporučeno za Vas</h2>
+        <p>Na temelju profila korisnika prikazuju se najrelevantnije usluge.</p>
+        <ul><li>Potvrda o mirovini</li><li>e-Matične knjige</li><li>Portal zdravlja</li></ul>
+      </article>
+      <article id="explain" class="card">
+        <h2>Objašnjenje pojmova</h2>
+        <p>Prije slanja zahtjeva možete zatražiti jednostavno objašnjenje pojmova.</p>
+        <button data-term="prebivalište">Što je prebivalište?</button>
+        <button data-term="boravište">Što je boravište?</button>
+      </article>
+    </section>
+    <section id="formArea" class="card service-form">
+      <h2>Zahtjev za dokument</h2>
+      <label>Vrsta dokumenta <select id="documentType"><option>Potvrda o mirovini</option><option>Rodni list</option><option>Domovnica</option></select></label>
+      <label>Svrha zahtjeva <input id="purpose" placeholder="npr. osobne potrebe" /></label>
+      <button id="submitRequest">Pošalji zahtjev</button>
+      <p id="status" class="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <aside id="assistant" class="assistant">
+    <div class="assistant-head">AI asistent</div>
+    <div id="messages" class="messages"><p class="bot">Pozdrav! Mogu Vas voditi korak po korak.</p></div>
+    <div class="assistant-input"><input id="chatInput" placeholder="Upišite pitanje..." /><button id="sendChat">Pošalji</button></div>
+  </aside>
+  <div id="overlay" class="overlay hidden"><div id="guideBox" class="guide-box"><h3 id="guideTitle"></h3><p id="guideText"></p><button id="nextGuide">Dalje</button><button id="closeGuide">Zatvori</button></div></div>
+  <script src="src/app.js"></script>
+</body>
+</html>
