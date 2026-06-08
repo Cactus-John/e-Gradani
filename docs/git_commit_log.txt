@@ -1,0 +1,6 @@
+c599238 | Romano Arar | T11/T13: testni scenariji i provjera prototipa
+ca0c0e3 | Bruno Čović | T7/T9/T10: mapiranje integracije i backend zahtjeva
+53a5cea | Ivan Bošnjak | T4/T6: implementiran interaktivni overlay vodic
+2caef71 | Ivan Bašić | T3/T8: logika AI asistenta i preporucenih usluga
+5cae2c0 | Romano Arar | T2/T12: dizajn responzivnog sucelja i povratne informacije
+63103c7 | Danijel Jurković | T1/T5: postavljanje projekta i strukture prototipa
